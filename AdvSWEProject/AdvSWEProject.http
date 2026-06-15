@@ -1,0 +1,6 @@
+@AdvSWEProject_HostAddress = http://localhost:5211
+
+GET {{AdvSWEProject_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,13 @@
+﻿namespace AdvSWEProject.DTOs.MembershipPlanDTOs
+{
+    public class membershipPlanDto
+    {
+        public Guid Id { get; set; }
+        public string? Name { get; set; }
+        public string? Description { get; set; }
+        public double Price { get; set; }
+        public int DurationInDays { get; set; }
+        public bool IsActive { get; set; }
+
+    }
+}
